@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+yfinance
+python-dotenv
+twilio
+sqlalchemy
+python-jose[cryptography]
+passlib[bcrypt]
+argon2-cffi
+python-multipart
+apscheduler
+feedparser
+requests
